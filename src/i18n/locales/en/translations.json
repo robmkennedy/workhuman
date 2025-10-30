@@ -1,0 +1,24 @@
+{
+    "app": {
+        "header": {
+            "title": "Rob Kennedy",
+            "nav": {
+                "challenge": "Challenge",
+                "about": "About"
+            }
+        },
+        "common": {
+            "error": "Error",
+            "loading": "Loading...",
+            "success": "Success!",
+            "empty": "None found :("
+        }
+    },
+    "challenge": {
+        "deck": "My Deck",
+        "catalog": "The Pokemon Catalog"
+    },
+    "about": {
+        "description": "A challenge project created for Nearform."
+    }
+}

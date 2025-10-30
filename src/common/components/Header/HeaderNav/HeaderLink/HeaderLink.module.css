@@ -1,0 +1,15 @@
+.root {
+    &:is([data-active],[aria-current='page']):hover {
+        background-color: transparent;
+    }
+
+    .body {
+        display: flex;
+        align-items: center;
+    }
+
+    svg {
+        width: 1.4rem;
+        height: 1.4rem;
+    }
+}
